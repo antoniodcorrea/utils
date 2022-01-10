@@ -10,7 +10,7 @@
   "scripts": {
     "build": "./webpack/build.sh",
     "publish:custom": "./webpack/publish.sh",
-    "clearComponents": "find components -name '*' -delete",
+    "clearUtils": "find utils -name '*' -delete",
     "test": "jest -u",
     "test:watch": "jest --watch --no-cache"
   },

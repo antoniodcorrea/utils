@@ -5,7 +5,7 @@ import { ROUTE_SRC, ROUTE_DIST } from './constants';
 
 module.exports = {
   name: 'Utils',
-  entry: path.join(ROUTE_SRC, 'components/index.ts'),
+  entry: path.join(ROUTE_SRC, 'utils/index.ts'),
   output: {
     filename: 'index.js',
     path: ROUTE_DIST,

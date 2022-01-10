@@ -8,6 +8,6 @@ node_modules
 ehthumbs.db
 Thumbs.db
 dist/*
-components/*
+utils/*
 .vscode
 __snapshots__

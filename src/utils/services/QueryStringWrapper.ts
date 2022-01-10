@@ -1,8 +1,8 @@
 import { defaultDecoder, parse, ParsedQs, stringify } from 'qs';
 
-import { getNested } from '../utils/object/getNested';
-import { mergeDeep } from '../utils/object/mergeDeep';
-import { omit } from '../utils/object/omit';
+import { getNested } from '../object/getNested';
+import { mergeDeep } from '../object/mergeDeep';
+import { omit } from '../object/omit';
 
 export class QueryStringWrapper {
   static extractQueryString(string: string): string {
