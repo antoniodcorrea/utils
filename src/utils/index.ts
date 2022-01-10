@@ -1,3 +1,4 @@
+export { TokenJWT } from './crypto/JWTToken';
 export { PasswordHasher } from './crypto/PasswordHasher';
 export { validateIpAddress } from './url/validateIpAddress';
 export { QueryStringWrapper } from './services/QueryStringWrapper';
