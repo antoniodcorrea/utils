@@ -1,3 +1,5 @@
+export { PasswordHasher } from './crypto/PasswordHasher';
+export { validateIpAddress } from './url/validateIpAddress';
 export { QueryStringWrapper } from './services/QueryStringWrapper';
 export { URLWrapper } from './services/URLWrapper';
 export { mockApiCall } from './async/mockApiCall';
