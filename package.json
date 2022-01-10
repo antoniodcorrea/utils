@@ -1,0 +1,52 @@
+{
+  "name": "@antoniodcorrea/utils",
+  "version": "0.0.1",
+  "description": "Utils library from antoniodcorrea",
+  "author": {
+    "name": "Antonio Diaz",
+    "email": "hello@antoniodiaz.me",
+    "url": "https://antoniodiaz.me"
+  },
+  "scripts": {
+    "build": "./webpack/build.sh",
+    "publish:custom": "./webpack/publish.sh",
+    "clearComponents": "find components -name '*' -delete",
+    "test": "jest -u",
+    "test:watch": "jest --watch --no-cache"
+  },
+  "dependencies": {
+    "@types/qs": "^6.9.5",
+    "babel-loader": "^8.1.0",
+    "eslint-plugin-prettier": "^3.4.0",
+    "eslint-plugin-simple-import-sort": "^5.0.3",
+    "lodash": "^4.17.15",
+    "ts-unused-exports": "^7.0.3",
+    "tslib": "^2.1.0",
+    "colors": "1.1.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^25.1.5",
+    "@types/webpack": "^4.41.10",
+    "@types/webpack-node-externals": "^1.7.1",
+    "@typescript-eslint/eslint-plugin": "^4.13.0",
+    "@typescript-eslint/parser": "^4.13.0",
+    "awesome-typescript-loader": "^5.2.1",
+    "case-sensitive-paths-webpack-plugin": "^2.2.0",
+    "clean-webpack-plugin": "^3.0.0",
+    "copy-webpack-plugin": "^5.1.1",
+    "eslint": "^6.8.0",
+    "eslint-plugin-import": "^2.20.2",
+    "friendly-errors-webpack-plugin": "^1.7.0",
+    "husky": "^4.2.5",
+    "jest": "^25.2.7",
+    "prettier": "^2.0.4",
+    "prettier-eslint": "^9.0.1",
+    "ts-jest": "^25.2.1",
+    "ts-loader": "^8.0.14",
+    "ts-node": "^8.8.2",
+    "typescript": "^4.0.5",
+    "webpack": "^4.29.2",
+    "webpack-cli": "^3.2.3",
+    "webpack-node-externals": "^1.7.2"
+  }
+}

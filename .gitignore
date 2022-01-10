@@ -1,0 +1,13 @@
+.DS*Store
+.DS_Store?
+.*_
+.Spotlight-V100
+.Trashes
+yarn.lock
+node_modules
+ehthumbs.db
+Thumbs.db
+dist/*
+components/*
+.vscode
+__snapshots__
