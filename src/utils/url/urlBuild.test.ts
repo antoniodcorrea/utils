@@ -1,4 +1,4 @@
-import urlBuild from './urlBuild';
+import { urlBuild } from './urlBuild';
 
 describe('urlBuild', () => {
   test('it should return a full url', () => {

@@ -3,7 +3,7 @@ export { PasswordHasher } from './crypto/PasswordHasher';
 export { validateIpAddress } from './url/validateIpAddress';
 export { QueryStringWrapper } from './services/QueryStringWrapper';
 export { URLWrapper } from './services/URLWrapper';
-export { mockApiCall } from './async/mockApiCall';
+export { mockAsync } from './async/mockAsync';
 export { numberLikeToNumber } from './converters/numberLikeToNumber';
 export { LocaleFormattedDate } from './Date/localeFormattedDate';
 export { unixTimeElapsed } from './Date/unixTimeElapsed';

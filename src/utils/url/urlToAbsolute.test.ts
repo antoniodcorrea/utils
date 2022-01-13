@@ -1,4 +1,4 @@
-import urlToAbsolute from './urlToAbsolute';
+import { urlToAbsolute } from './urlToAbsolute';
 
 describe('urlToAbsolute', () => {
   test('it should return a string with leading slash and no trailing slash', () => {

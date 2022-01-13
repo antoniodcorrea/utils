@@ -33,7 +33,7 @@ describe('QueryStringWrapper', () => {
         field21: ['value211', 'value212'],
         field22: 'value221',
       },
-      field3: 31,
+      field3: '31',
     };
     const params = QueryStringWrapper.parseQueryString(queryString);
 

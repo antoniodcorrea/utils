@@ -1,14 +1,14 @@
-import { mockApiCall } from './mockApiCall';
+import { mockAsync } from './mockAsync';
 
-describe('mockApiCall', () => {
+describe('mockAsync', () => {
   test('it should succeed', async () => {
-    const result = await mockApiCall();
+    const result = await mockAsync();
 
     expect(result?.success).toEqual(true);
   });
 
   test('it should return data', async () => {
-    const result = await mockApiCall({
+    const result = await mockAsync({
       data: {
         nestedKey: 'Nested data',
       },
@@ -18,10 +18,10 @@ describe('mockApiCall', () => {
   });
 
   test('it should throw if we ask for it', async () => {
-    const action = async () => {
-      return await mockApiCall({ success: false });
-    };
-
-    await expect(action()).rejects.toThrow();
+    try {
+      await mockAsync({ success: false });
+    } catch (error) {
+      await expect(error).toThrowError('Error');
+    }
   });
 });
