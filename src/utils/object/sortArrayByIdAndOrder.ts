@@ -14,6 +14,10 @@ export const sortArrayByIdAndOrder = <T extends Array<SortableDataItem>>({
 }): T => {
   const itemOrigin = data.find((item) => item.id === id);
   const itemTarget = data.find((item) => item.order === order);
+
+  if (!data || !data.length) return [] as T;
+  if (!itemOrigin || !itemTarget) return data;
+
   // Moved to an upper order
   const up = itemOrigin.order < itemTarget.order;
 
