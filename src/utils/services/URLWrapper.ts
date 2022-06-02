@@ -22,9 +22,7 @@ export class URLWrapper {
       this.host = url.hostname;
       this.path = url.pathname;
       this.search = this.url?.search;
-    } catch (err) {
-      console.error('Un-parsable URL', err);
-    }
+    } catch {}
   }
 
   getHref(): string | undefined {

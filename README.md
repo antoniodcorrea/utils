@@ -25,5 +25,3 @@ Only publish:
 ## Notes
 
 - Use of aliased urls is forbidden, as the client code can't interpret aliased routes
-
-[1]
