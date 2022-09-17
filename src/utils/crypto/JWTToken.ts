@@ -1,9 +1,9 @@
 import jwt, { JwtPayload } from 'jsonwebtoken';
 
-interface TokenContent<T> {
+type TokenContent<T> = {
   exp: number;
   content: T;
-}
+};
 
 export class TokenJWT {
   private secret: string;
@@ -12,12 +12,13 @@ export class TokenJWT {
     this.secret = secret;
   }
 
-  createToken<T>(data: T, expiration: number /* expiration date in ms since epoch */): string | JwtPayload {
+  createToken<T>(data: T, expiration?: number /* expiration date in ms since epoch */): string | JwtPayload {
     const msSinceEpoch = Date.now();
     const threeMonthsMs = 1000 * 60 * 60 * 24 * 30 * 3;
+    const expirationDateDefault = msSinceEpoch + threeMonthsMs;
 
     const tokenContent: TokenContent<T> = {
-      exp: expiration || msSinceEpoch + threeMonthsMs,
+      exp: expiration || expirationDateDefault,
       content: data,
     };
 
