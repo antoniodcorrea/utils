@@ -1,4 +1,9 @@
-import jwt from 'jsonwebtoken';
+import jwt, { JwtPayload } from 'jsonwebtoken';
+
+interface TokenContent<T> {
+  exp: number;
+  content: T;
+}
 
 export class TokenJWT {
   private secret: string;
@@ -7,8 +12,16 @@ export class TokenJWT {
     this.secret = secret;
   }
 
-  createToken(string: unknown) {
-    const token = jwt.sign(JSON.stringify(string), this.secret);
+  createToken<T>(data: T, expiration: number /* expiration date in ms since epoch */): string | JwtPayload {
+    const msSinceEpoch = Date.now();
+    const threeMonthsMs = 1000 * 60 * 60 * 24 * 30 * 3;
+
+    const tokenContent: TokenContent<T> = {
+      exp: expiration || msSinceEpoch + threeMonthsMs,
+      content: data,
+    };
+
+    const token = jwt.sign(JSON.stringify(tokenContent), this.secret);
 
     return token;
   }
@@ -16,11 +29,19 @@ export class TokenJWT {
   decodeToken<T>(string: string): T {
     if (!string) return null;
 
-    try {
-      const token = jwt.verify(string, this.secret);
+    const msSinceEpoch = Date.now();
 
-      return token as unknown as T;
-    } catch {
+    try {
+      const token: TokenContent<T> = jwt.verify(string, this.secret) as TokenContent<T>;
+
+      if (token.exp < msSinceEpoch) {
+        return null;
+      }
+
+      return token.content;
+    } catch (error) {
+      console.error(error);
+
       return null;
     }
   }
