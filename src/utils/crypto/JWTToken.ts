@@ -22,7 +22,9 @@ export class TokenJWT {
       content: data,
     };
 
-    const token = jwt.sign(JSON.stringify(tokenContent), this.secret);
+    const token = jwt.sign(JSON.stringify(tokenContent), this.secret, {
+      algorithm: 'HS512',
+    });
 
     return token;
   }
