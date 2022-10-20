@@ -12,7 +12,7 @@ export class TokenJWT {
     this.secret = secret;
   }
 
-  createToken<T>(data: T, expiration?: number /* expiration date in ms since epoch */): string | JwtPayload {
+  createToken<T>(data: T, expiration?: number /* expiration date in ms since epoch */): string {
     const msSinceEpoch = Date.now();
     const threeMonthsMs = 1000 * 60 * 60 * 24 * 30 * 3;
     const expirationDateDefault = msSinceEpoch + threeMonthsMs;
