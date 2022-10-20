@@ -1,6 +1,6 @@
 export const DEFAULT_THROTTLE_VALUE = 50;
 
-export const throttle = (functionParameter, delayParameter: number) => {
+export const throttle = (functionParameter, delayParameter: number = DEFAULT_THROTTLE_VALUE) => {
   let prev = 0;
 
   return (...args) => {

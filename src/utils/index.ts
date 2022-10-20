@@ -12,7 +12,7 @@ export { getSelectionRange } from './dom/getSelectionRange';
 export { isDomAvailable } from './dom/isDomAvailable';
 export { getExtension } from './file/getExtension';
 export { removeExtension } from './file/removeExtension';
-export { throttle, DEFAULT_THROTTLE_VALUE } from './function/throttle';
+export { throttle } from './function/throttle';
 export { noop } from './general/noop';
 export { serializerFromArrayToByKey } from './serializers/serializerFromArrayToByKey';
 export { camelize } from './string/camelize';
