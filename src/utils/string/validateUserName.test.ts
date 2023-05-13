@@ -13,6 +13,9 @@ describe('validateUserName', () => {
   test('it should identify wrong user name with numbers at the beginning', () => {
     expect(validateUserName('1user')).toBe(false);
   });
+  test('it should identify wrong user name with numbers at the beginning', () => {
+    expect(validateUserName('_user')).toBe(false);
+  });
   test('it should identify wrong user name with few characters', () => {
     expect(validateUserName('u')).toBe(false);
   });
@@ -23,6 +26,6 @@ describe('validateUserName', () => {
     expect(validateUserName('u234567890123')).toBe(false);
   });
   test('it should identify corrent user name', () => {
-    expect(validateUserName('u23456789012')).toBe(true);
+    expect(validateUserName('u2345678901')).toBe(true);
   });
 });
