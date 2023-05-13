@@ -22,6 +22,7 @@ export { stringToDashCase } from './string/stringToDashCase';
 export { testStringHasWhiteSpaces } from './string/testStringHasWhiteSpaces';
 export { validateEmailAddress } from './string/validateEmailAddress';
 export { validatePassword } from './string/validatePassword';
+export { validateUserName } from './string/validateUserName';
 export { addDefaultHttps } from './url/addDefaultHttps';
 export { imageUrlSplitBySizes } from './url/imageUrlSplitBySizes';
 export { testAddDefaultProtocol } from './url/testAddDefaultProtocol';
