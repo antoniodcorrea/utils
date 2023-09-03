@@ -11,7 +11,6 @@ module.exports = {
     path: ROUTE_DIST,
     libraryTarget: 'commonjs2',
     globalObject: "(typeof self !== 'undefined' ? self : this)", // https://stackoverflow.com/questions/49111086/webpack-4-universal-library-target
-    library: 'Utils',
     umdNamedDefine: true,
   },
   // For node, as we want to do SSR with them
