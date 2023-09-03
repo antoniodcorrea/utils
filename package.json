@@ -1,6 +1,6 @@
 {
   "name": "@antoniodcorrea/utils",
-  "version": "1.0.270",
+  "version": "1.0.269",
   "description": "Utils library from antoniodcorrea",
   "author": {
     "name": "Antonio Diaz",
@@ -17,6 +17,7 @@
   "dependencies": {
     "crypto": "^1.0.1",
     "isomorphic-dompurify": "^1.8.0",
+    "jsonwebtoken": "^9.0.2",
     "psl": "^1.9.0",
     "qs": "^6.11.2"
   },
