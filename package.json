@@ -17,7 +17,7 @@
   "dependencies": {
     "crypto": "^1.0.1",
     "isomorphic-dompurify": "^1.8.0",
-    "jsonwebtoken": "^9.0.2",
+    "jsonwebtoken": "^8.5.1",
     "psl": "^1.9.0",
     "qs": "^6.11.2"
   },
