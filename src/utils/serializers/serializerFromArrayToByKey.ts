@@ -1,4 +1,4 @@
-import { get } from "../object/get";
+import get from 'lodash/get';
 
 type SerializerByKey = <T, K>(props: {
   data: Array<T>;

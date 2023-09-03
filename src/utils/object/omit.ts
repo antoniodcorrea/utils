@@ -1,11 +1,14 @@
+// https://levelup.gitconnected.com/omit-is-being-removed-in-lodash-5-c1db1de61eaf
+
+import unset from 'lodash/unset';
+
 export const omit = (
   originalObject: Record<string, unknown> = {},
   keysToOmit: string[] = []
 ): Record<string, unknown> => {
-  const keysToRemove = new Set(keysToOmit.flat()); // flatten the props, and convert to a Set
+  const clonedObject = { ...originalObject };
 
-  return Object.fromEntries( // convert the entries back to object
-    Object.entries(originalObject) // convert the object to entries
-      .filter(([k]) => !keysToRemove.has(k)) // remove entries with keys that exist in the Set
-  );
+  keysToOmit.forEach((item) => unset(clonedObject, item));
+
+  return clonedObject;
 };
