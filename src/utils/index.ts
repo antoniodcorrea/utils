@@ -39,4 +39,3 @@ export { isArray } from './object/isArray';
 export { isObject } from './object/isObject';
 export { mergeDeep } from './object/mergeDeep';
 export { omit } from './object/omit';
-export { get } from './object/get';
