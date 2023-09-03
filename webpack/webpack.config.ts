@@ -11,6 +11,10 @@ module.exports = {
     filename: 'index.js',
     path: ROUTE_DIST,
     globalObject: 'this',
+    library: {
+      name: 'Utils',
+      type: 'umd',
+    },
   },
   experiments: {
     outputModule: true,
