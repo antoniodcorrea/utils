@@ -7,15 +7,16 @@ module.exports = {
   name: 'Utils',
   entry: path.join(ROUTE_SRC, 'utils/index.ts'),
   output: {
-    library: 'Utils',
     filename: 'index.js',
     path: ROUTE_DIST,
-    libraryTarget: 'umd',
+    libraryTarget: 'module',
     globalObject: 'this',
     umdNamedDefine: true,
   },
+  experiments: {
+    outputModule: true,
+  },
   // For node, as we want to do SSR with them
-  target: 'node',
   devtool: 'eval-cheap-module-source-map',
   // Don't include node_modules neither React in the modules bundles
   externals: [nodeExternals(), 'react', 'react-datepicker'],
