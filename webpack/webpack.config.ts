@@ -21,14 +21,14 @@ module.exports = {
   // For node, as we want to do SSR with them
   devtool: 'eval-cheap-module-source-map',
   // Don't include node_modules neither React in the modules bundles
-  externals: {
-    ...nodeExternals(),
-    lodash: {
-    commonjs: 'lodash',
-    amd: 'lodash',
-    root: '_', // indicates global variable
-    },
-  },
+  externals: [nodeExternals()],
+    // ...nodeExternals(),
+    // lodash: {
+    // commonjs: 'lodash',
+    // amd: 'lodash',
+    // root: '_', // indicates global variable
+    // },
+  // },
   resolve: {
     extensions: ['.js', '.ts'],
   },
