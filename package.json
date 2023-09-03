@@ -1,6 +1,6 @@
 {
   "name": "@antoniodcorrea/utils",
-  "version": "1.0.238",
+  "version": "1.0.242",
   "description": "Utils library from antoniodcorrea",
   "author": {
     "name": "Antonio Diaz",
@@ -41,5 +41,6 @@
     "webpack": "^5.88.2",
     "webpack-cli": "^5.1.4",
     "webpack-node-externals": "^3.0.0"
-  }
+  },
+  "module": "src/utils/index.js"
 }

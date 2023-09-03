@@ -5,6 +5,7 @@ import { ROUTE_SRC, ROUTE_DIST } from './constants';
 
 module.exports = {
   name: 'Utils',
+  mode: 'production',
   entry: path.join(ROUTE_SRC, 'utils/index.ts'),
   output: {
     filename: 'index.js',
@@ -12,13 +13,14 @@ module.exports = {
     globalObject: 'this',
     umdNamedDefine: true,
     library: {
+      name: 'Utils',
       type: 'umd',
     },
   },
   // For node, as we want to do SSR with them
   devtool: 'eval-cheap-module-source-map',
   // Don't include node_modules neither React in the modules bundles
-  externals: [nodeExternals(), 'react', 'react-datepicker'],
+  externals: [nodeExternals()],
   resolve: {
     extensions: ['.js', '.ts'],
   },
