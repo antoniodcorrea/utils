@@ -18,7 +18,7 @@ module.exports = {
     },
   },
   // For node, as we want to do SSR with them
-  target: 'node',
+  target: 'web',
   devtool: 'eval-cheap-module-source-map',
   // Don't include node_modules in the modules bundles
   externals: [nodeExternals()],
