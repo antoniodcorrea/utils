@@ -6,6 +6,7 @@ import { ROUTE_SRC, ROUTE_DIST } from './constants';
 module.exports = {
   name: 'Utils',
   mode: 'production',
+  target: 'node',
   entry: path.join(ROUTE_SRC, 'utils/index.ts'),
   output: {
     filename: 'index.js',
@@ -20,7 +21,14 @@ module.exports = {
   // For node, as we want to do SSR with them
   devtool: 'eval-cheap-module-source-map',
   // Don't include node_modules neither React in the modules bundles
-  externals: [nodeExternals()],
+  externals: {
+    ...nodeExternals(),
+    lodash: {
+    commonjs: 'lodash',
+    amd: 'lodash',
+    root: '_', // indicates global variable
+    },
+  },
   resolve: {
     extensions: ['.js', '.ts'],
   },
