@@ -7,10 +7,11 @@ module.exports = {
   name: 'Utils',
   entry: path.join(ROUTE_SRC, 'utils/index.ts'),
   output: {
+    library: 'Utils',
     filename: 'index.js',
     path: ROUTE_DIST,
-    libraryTarget: 'commonjs2',
-    globalObject: "(typeof self !== 'undefined' ? self : this)", // https://stackoverflow.com/questions/49111086/webpack-4-universal-library-target
+    libraryTarget: 'umd',
+    globalObject: 'this',
     umdNamedDefine: true,
   },
   // For node, as we want to do SSR with them
