@@ -1,5 +1,4 @@
-export { TokenJWT } from './crypto/TokenJWT';
-export { PasswordHasher } from './crypto/PasswordHasher';
+
 export { validateIpAddress } from './url/validateIpAddress';
 export { QueryStringWrapper } from './services/QueryStringWrapper';
 export { URLWrapper } from './services/URLWrapper';
@@ -7,9 +6,6 @@ export { mockAsync } from './async/mockAsync';
 export { numberLikeToNumber } from './converters/numberLikeToNumber';
 export { LocaleFormattedDate } from './Date/localeFormattedDate';
 export { unixTimeElapsed } from './Date/unixTimeElapsed';
-export { getSelectionCoords } from './dom/getSelectionCoords';
-export { getSelectionRange } from './dom/getSelectionRange';
-export { isDomAvailable } from './dom/isDomAvailable';
 export { getExtension } from './file/getExtension';
 export { removeExtension } from './file/removeExtension';
 export { throttle } from './function/throttle';
