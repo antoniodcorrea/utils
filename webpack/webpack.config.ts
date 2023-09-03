@@ -9,12 +9,11 @@ module.exports = {
   output: {
     filename: 'index.js',
     path: ROUTE_DIST,
-    libraryTarget: 'module',
     globalObject: 'this',
     umdNamedDefine: true,
-  },
-  experiments: {
-    outputModule: true,
+    library: {
+      type: 'umd',
+    },
   },
   // For node, as we want to do SSR with them
   devtool: 'eval-cheap-module-source-map',
