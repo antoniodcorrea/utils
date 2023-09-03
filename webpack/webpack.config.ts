@@ -12,6 +12,9 @@ module.exports = {
     path: ROUTE_DIST,
     globalObject: 'this',
   },
+  experiments: {
+    outputModule: true,
+  },
   // For node, as we want to do SSR with them
   target: 'node',
   // devtool: 'eval-cheap-module-source-map',
