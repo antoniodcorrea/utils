@@ -11,11 +11,6 @@ module.exports = {
     filename: 'index.js',
     path: ROUTE_DIST,
     globalObject: 'this',
-    umdNamedDefine: true,
-    library: {
-      name: 'Utils',
-      type: 'umd',
-    },
   },
   // For node, as we want to do SSR with them
   target: 'node',
