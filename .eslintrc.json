@@ -4,19 +4,28 @@
     "es6": true,
     "node": true
   },
-  "extends": [ "plugin:@typescript-eslint/recommended"],
+  "extends": ["plugin:@typescript-eslint/recommended", "plugin:storybook/recommended"],
   "globals": {
     "Atomics": "readonly",
     "SharedArrayBuffer": "readonly"
   },
   "parser": "@typescript-eslint/parser",
   "parserOptions": {
+    "ecmaFeatures": {
+      "jsx": true
+    },
     "ecmaVersion": 2018,
     "sourceType": "module"
   },
-  "plugins": [ "@typescript-eslint"],
+  "plugins": ["@typescript-eslint"],
   "rules": {
-    "indent": ["warn", 2, { "SwitchCase": 1 }],
+    "indent": [
+      "warn",
+      2,
+      {
+        "SwitchCase": 1
+      }
+    ],
     "linebreak-style": ["error", "unix"],
     "quotes": ["warn", "single"],
     "semi": ["warn", "always"],
@@ -25,7 +34,12 @@
     "no-undef": 0,
     "arrow-parens": ["error", "always"],
     "quote-props": ["error", "as-needed"],
-    "no-duplicate-imports": ["error", { "includeExports": false }],
+    "no-duplicate-imports": [
+      "error",
+      {
+        "includeExports": false
+      }
+    ],
     "no-redeclare": 0,
     "no-dupe-keys": 0,
     "no-debugger": 1,
@@ -35,7 +49,6 @@
     "@typescript-eslint/no-explicit-any": 0,
     "arrow-body-style": 0,
     "@typescript-eslint/explicit-function-return-type": 0,
-    "prefer-spread": 0,
-
+    "prefer-spread": 0
   }
 }

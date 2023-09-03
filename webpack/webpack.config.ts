@@ -16,9 +16,9 @@ module.exports = {
   },
   // For node, as we want to do SSR with them
   target: 'node',
-  devtool: '#source-map',
-  // Don't include node_modules
-  externals: [nodeExternals()],
+  devtool: 'eval-cheap-module-source-map',
+  // Don't include node_modules neither React in the modules bundles
+  externals: [nodeExternals(), 'react', 'react-datepicker'],
   resolve: {
     extensions: ['.js', '.ts'],
   },
@@ -26,7 +26,7 @@ module.exports = {
     rules: [
       {
         test: /\.(js|ts)$/,
-        loader: ['ts-loader'],
+        use: ['ts-loader'],
         exclude: /node_modules/,
       },
     ],

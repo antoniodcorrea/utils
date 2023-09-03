@@ -18,11 +18,12 @@ export class LocaleFormattedDate {
   getLocaleFormattedDate(options?: { [key: string]: string }): string {
     if (!this.locale || this.locale === '') return;
 
+    // We need to cast to Intl.DateTimeFormatOptions as there is a mismatch between the usual interface and the exposed type
     const defaultLocaleOptions = {
       year: 'numeric',
       month: 'long',
       day: 'numeric',
-    };
+    } as Intl.DateTimeFormatOptions;
     const localeOptions = options || defaultLocaleOptions;
     const formattedDate = this.date.toLocaleDateString(this.locale, localeOptions);
 
