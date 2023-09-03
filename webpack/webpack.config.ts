@@ -15,7 +15,7 @@ module.exports = {
     umdNamedDefine: true,
   },
   // For node, as we want to do SSR with them
-  target: 'web',
+  target: 'node',
   devtool: 'eval-cheap-module-source-map',
   // Don't include node_modules neither React in the modules bundles
   externals: [nodeExternals(), 'react', 'react-datepicker'],
