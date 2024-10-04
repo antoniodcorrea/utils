@@ -1,4 +1,3 @@
-
 export { validateIpAddress } from './url/validateIpAddress';
 export { QueryStringWrapper } from './services/QueryStringWrapper';
 export { URLWrapper } from './services/URLWrapper';
@@ -35,3 +34,4 @@ export { isArray } from './object/isArray';
 export { isObject } from './object/isObject';
 export { mergeDeep } from './object/mergeDeep';
 export { omit } from './object/omit';
+export { removeNonASCII } from './string/removeNonASCII';
