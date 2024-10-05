@@ -3,7 +3,7 @@ export const getIdFromSlug = (string: string): string => {
     return null;
   }
 
-  const match = string.match(/-(\d+)$/);
+  const match = string.match(/-?(\d+)$/);
 
   const result = match && match[1];
   return result;
