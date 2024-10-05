@@ -35,3 +35,5 @@ export { isObject } from './object/isObject';
 export { mergeDeep } from './object/mergeDeep';
 export { omit } from './object/omit';
 export { removeNonASCII } from './string/removeNonASCII';
+export { createSlugString } from './string/createSlugString';
+export { getIdFromSlug } from './string/getIdFromSlug';
