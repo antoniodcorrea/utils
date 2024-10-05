@@ -1,6 +1,6 @@
 {
   "name": "@antoniodcorrea/utils",
-  "version": "1.0.281",
+  "version": "1.0.282",
   "description": "Utils library from antoniodcorrea",
   "author": {
     "name": "Antonio Diaz",
@@ -21,6 +21,7 @@
   "devDependencies": {
     "@babel/preset-env": "^7.23.9",
     "@babel/preset-typescript": "^7.23.3",
+    "@types/jest": "^29.5.13",
     "babel-loader": "^9.1.3",
     "case-sensitive-paths-webpack-plugin": "^2.4.0",
     "clean-webpack-plugin": "^4.0.0",

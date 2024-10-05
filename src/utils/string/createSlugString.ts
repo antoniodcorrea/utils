@@ -1,5 +1,7 @@
 export const createSlugString = (string: string): string => {
-  console.log('string: ', string);
+  if (!string) {
+    return null;
+  }
 
   return string
     .replaceAll(' ', '-')
